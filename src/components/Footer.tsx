@@ -14,29 +14,21 @@ export function Footer() {
     setIsAnimating(true);
     setIsSubscribed(true);
 
-    // In a real application, you would handle the form submission here (e.g., call an API)
     console.log("Subscribing with email:", email);
     
-    // Simulate the rocket animation duration
     setTimeout(() => {
       setIsAnimating(false);
     }, 1500);
 
-    // Hide the success message after 3 seconds
     setTimeout(() => {
       setIsSubscribed(false);
-      setEmail(""); // Clear the input field
+      setEmail("");
     }, 3000);
   };
 
   return (
-
-
-    <div
-      className="bg-[#122315] text-[#F6F3E7] relative font-sans py-6 px-4"
-    >
+    <div className="bg-[#122315] text-[#F6F3E7] relative font-sans py-6 px-4">
       <style>{`
-        /* Animated line effect for links on hover */
         .link-underline {
           position: relative;
           text-decoration: none;
@@ -56,18 +48,13 @@ export function Footer() {
           visibility: visible;
           width: 100%;
         }
-
-        /* Keyframes for the glowing text effect on button hover */
         @keyframes text-glow {
           0%, 100% { text-shadow: 0 0 5px rgba(246, 243, 231, 0.4); }
           50% { text-shadow: 0 0 10px rgba(246, 243, 231, 0.8); }
         }
-
         .subscribe-button:hover h4 {
           animation: text-glow 1.5s infinite;
         }
-
-        /* Keyframes for rocket animation */
         @keyframes rocket-launch {
           0% {
             transform: translateY(0) rotate(0deg);
@@ -88,7 +75,7 @@ export function Footer() {
                 GET IN TOUCH
               </h2>
               <p className="text-base sm:text-lg mb-8 opacity-80 max-w-md">
-                Don't miss a beat! Join our community to receive the latest updates, special offers, and insights on branding and digital media.
+                Don&apos;t miss a beat! Join our community to receive the latest updates, special offers, and insights on branding and digital media.
               </p>
               
               {/* Email Subscription Form */}
@@ -116,7 +103,7 @@ export function Footer() {
               {/* Subscription success message */}
               {isSubscribed && (
                 <p className="text-sm text-[#55F063] mt-2 transition-opacity duration-300">
-                  Thanks for subscribing! You're all set.
+                  Thanks for subscribing! You&apos;re all set.
                 </p>
               )}
 
@@ -152,6 +139,7 @@ export function Footer() {
               </div>
 
               {/* Services */}
+              <div>
                 <h4 className="font-bold mb-4 text-base sm:text-lg">SERVICES</h4>
                 <ul className="space-y-2 text-sm">
                   <li><a href="#" className="link-underline">WEB DESIGN</a></li>
@@ -160,22 +148,11 @@ export function Footer() {
                   <li><a href="#" className="link-underline">VIDEO EDITING</a></li>
                 </ul>
               </div>
-              
-              {/* Contact */}
-              {/* <div>
-                <h4 className="font-bold mb-4 text-base sm:text-lg">CONTACT</h4>
-                <ul className="space-y-2 text-sm">
-                  <li><a href="#" className="link-underline">EMAIL</a></li>
-                  <li><a href="#" className="link-underline">PHONE</a></li>
-                  <li><a href="#" className="link-underline">ADDRESS</a></li>
-                </ul>
-              </div> */}
             </div>
           </div>
         </div>
-
       </div>
-    
+    </div>
   );
 }
 
